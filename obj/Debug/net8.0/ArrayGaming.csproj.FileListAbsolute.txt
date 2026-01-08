@@ -1,0 +1,14 @@
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.AssemblyInfoInputs.cache
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.AssemblyInfo.cs
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.csproj.CoreCompileInputs.cache
+D:\csharp\ArrayGaming\bin\Debug\net8.0\ArrayGaming.exe
+D:\csharp\ArrayGaming\bin\Debug\net8.0\ArrayGaming.deps.json
+D:\csharp\ArrayGaming\bin\Debug\net8.0\ArrayGaming.runtimeconfig.json
+D:\csharp\ArrayGaming\bin\Debug\net8.0\ArrayGaming.dll
+D:\csharp\ArrayGaming\bin\Debug\net8.0\ArrayGaming.pdb
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.dll
+D:\csharp\ArrayGaming\obj\Debug\net8.0\refint\ArrayGaming.dll
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.pdb
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ArrayGaming.genruntimeconfig.cache
+D:\csharp\ArrayGaming\obj\Debug\net8.0\ref\ArrayGaming.dll
